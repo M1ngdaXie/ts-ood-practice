@@ -1,0 +1,14 @@
+{
+  "name": "ts-ood-practice",
+  "version": "1.0.0",
+  "scripts": {
+    "payment": "bun run ts-ood-payment/index.ts",
+    "vending": "bun run ts-ood-vending/index.ts",
+    "eventbus": "bun run ts-ood-eventbus/index.ts",
+    "miniagent": "bun run miniagent/index.ts",
+    "chatroom" : "bun run ts-ood-chatroom/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2"
+  }
+}
