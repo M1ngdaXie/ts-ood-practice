@@ -1,0 +1,12 @@
+{
+  "name": "ts-ood-payment",
+  "version": "1.0.0",
+  "description": "payment",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --exec ts-node index.ts"
+  }
+}
