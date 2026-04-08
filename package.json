@@ -6,7 +6,8 @@
     "vending": "bun run ts-ood-vending/index.ts",
     "eventbus": "bun run ts-ood-eventbus/index.ts",
     "miniagent": "bun run miniagent/index.ts",
-    "chatroom" : "bun run ts-ood-chatroom/index.ts"
+    "chatroom" : "bun run ts-ood-chatroom/index.ts",
+    "bj" : "bun run ts-ood-blackjack/index.ts"
   },
   "devDependencies": {
     "@types/node": "^25.5.2"
